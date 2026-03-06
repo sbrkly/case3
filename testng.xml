@@ -1,0 +1,7 @@
+<suite name="Case3">
+    <test name="Case3Test">
+        <classes>
+            <class name="tests.Case3Test"/>
+        </classes>
+    </test>
+</suite>
